@@ -1,9 +1,11 @@
 { lib, pkgs, ... }:
 let
   names = [
+    "burpsuite"
     "claude-code"
     "discord"
     "obsidian"
+    "stremio-linux-shell"
     "viber"
   ];
 in

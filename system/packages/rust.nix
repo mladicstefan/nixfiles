@@ -15,6 +15,7 @@
     cargo-watch
     evcxr
     mdbook
+    mdbook-linkcheck2
     samply
     scraper
   ];
