@@ -1,6 +1,7 @@
 { lib, pkgs, ... }:
 let
   hyprlock = lib.getExe pkgs.hyprlock;
+  lock = "${lib.getExe' pkgs.systemd "loginctl"} lock-session";
   dpms =
     action: "${lib.getExe' pkgs.hyprland "hyprctl"} dispatch 'hl.dsp.dpms({ action = \"${action}\" })'";
 in
@@ -10,13 +11,13 @@ in
     settings = {
       general = {
         lock_cmd = "${lib.getExe' pkgs.procps "pgrep"} -x hyprlock || ${hyprlock}";
-        before_sleep_cmd = "${lib.getExe' pkgs.systemd "loginctl"} lock-session";
+        before_sleep_cmd = lock;
         after_sleep_cmd = dpms "enable";
       };
       listener = [
         {
           timeout = 300;
-          on-timeout = hyprlock;
+          on-timeout = lock;
         }
         {
           timeout = 600;
