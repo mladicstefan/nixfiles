@@ -9,8 +9,11 @@
     auditd.enable = true;
   };
 
-  systemd.services.audit-rules-nixos.unitConfig.RequiresMountsFor = [
-    "/run/wrappers"
-    "/var/log"
-  ];
+  systemd.services.audit-rules-nixos = {
+    after = [ "systemd-tmpfiles-setup.service" ];
+    unitConfig.RequiresMountsFor = [
+      "/run/wrappers"
+      "/var/log"
+    ];
+  };
 }

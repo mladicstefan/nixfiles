@@ -9,6 +9,8 @@
       "page_alloc.shuffle=1"
       "randomize_kstack_offset=on"
       "vsyscall=none"
+      "hash_pointers=always"
+      "iommu.strict=1"
       "zswap.enabled=0"
     ];
   };

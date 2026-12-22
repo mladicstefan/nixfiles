@@ -24,3 +24,9 @@
 -a always,exit -F arch=b32 -F dir=/etc -S unlink,unlinkat,rename,renameat,renameat2 -F auid>=1000 -F auid!=-1 -k delete
 -a always,exit -F dir=/run/wrappers -F perm=x -F auid>=1000 -F auid!=-1 -k privileged
 -w /etc/apparmor -p wa -k MAC-policy
+-a never,exit -F arch=b64 -F dir=/home/djamla/.cache -S unlink,unlinkat,rename,renameat,renameat2,rmdir
+-a never,exit -F arch=b64 -F dir=/home/djamla/.zen -S unlink,unlinkat,rename,renameat,renameat2,rmdir
+-a always,exit -F arch=b64 -F dir=/home/djamla -S unlink,unlinkat,rename,renameat,renameat2,rmdir -F auid>=1000 -F auid!=-1 -k home-delete
+-a never,exit -F arch=b32 -F dir=/home/djamla/.cache -S unlink,unlinkat,rename,renameat,renameat2,rmdir
+-a never,exit -F arch=b32 -F dir=/home/djamla/.zen -S unlink,unlinkat,rename,renameat,renameat2,rmdir
+-a always,exit -F arch=b32 -F dir=/home/djamla -S unlink,unlinkat,rename,renameat,renameat2,rmdir -F auid>=1000 -F auid!=-1 -k home-delete
