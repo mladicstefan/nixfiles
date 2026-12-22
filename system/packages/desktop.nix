@@ -13,6 +13,7 @@
     nwg-look
     papirus-icon-theme
     pavucontrol
+    pipewire.jack
     rofi
     waybar
   ];

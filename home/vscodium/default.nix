@@ -13,8 +13,15 @@
       extensions = with pkgs.vscode-extensions; [
         esbenp.prettier-vscode
         llvm-vs-code-extensions.lldb-dap
+        ms-python.black-formatter
+        ms-python.debugpy
         ms-python.python
+        ms-python.vscode-python-envs
         ms-toolsai.jupyter
+        ms-toolsai.jupyter-keymap
+        ms-toolsai.jupyter-renderers
+        ms-toolsai.vscode-jupyter-cell-tags
+        ms-toolsai.vscode-jupyter-slideshow
         vscodevim.vim
         ziglang.vscode-zig
       ];
