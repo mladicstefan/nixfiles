@@ -63,5 +63,9 @@
     {
       nixosConfigurations = lib.mapAttrs (name: _: host name) (builtins.readDir ./hosts);
       formatter.${system} = nixpkgs.legacyPackages.${system}.nixfmt-tree;
+      checks.${system}.citations = nixpkgs.legacyPackages.${system}.runCommand "citations" { } ''
+        sh ${./citations.sh} ${./README.md} ${./CITATIONS.md}
+        touch $out
+      '';
     };
 }

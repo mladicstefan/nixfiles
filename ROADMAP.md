@@ -1,42 +1,22 @@
 # Roadmap
 
-- Backup job
+- Backup on an external disk
 - Claude Desktop
-- Chromium
-- Firefox
-- Burp Suite
-- AnyDesk
-- Ollama
-- Stremio
-- containerlab
 - rustfilt
-- mdbook-linkcheck
-- SF Pro font
+- containerlab default network
 - Token wrappers for command-line tools
 - Commit signing with an SSH key
-- FIDO2 key for SSH
 - Sandbox for AI agents
-- Small virtual machines, one per identity
-- Identity forwarding from the main system to those virtual machines
-- Kernel hardening parameters
-- Kernel sysctl hardening
-- DNS over TLS
-- Automatic updates
-- Minimum password length
-- Antivirus
-- Hardware key for sudo
-- Separate administrator account
-- Log of refused connections
-- LLMNR and mDNS off
+- GPU for the virtual machines
+- Ollama access from a virtual machine
+- Mullvad lockdown mode with Tailscale
 - Zen extension allowlist
-- Vulnerability scan timer
-- Weekly log summary
-- Restore test
-- Mullvad kill switch for virtual machines
 - More AppArmor profiles
-- Audit of deletes in `/home`
+- Whitelist for the vulnerability scan
 - Build of the `laptop` host
 - USBGuard test with real devices
 - thinkfan test
 - libvirt guest test
 - Snapshot rollback test
+- Test of the SSH prompt with a real click
+- Test of guest access to Docker containers
