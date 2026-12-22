@@ -1,0 +1,26 @@
+-c
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/sudoers -p wa -k sudoers
+-w /etc/pam.d -p wa -k pam
+-w /var/lib/lastlog -p wa -k logins
+-a always,exit -F arch=b64 -S adjtimex,settimeofday,clock_settime -k time-change
+-a always,exit -F arch=b32 -S adjtimex,settimeofday,clock_settime -k time-change
+-w /etc/localtime -p wa -k time-change
+-a always,exit -F arch=b64 -S sethostname,setdomainname -k network-config
+-a always,exit -F arch=b32 -S sethostname,setdomainname -k network-config
+-w /etc/hosts -p wa -k network-config
+-w /etc/NetworkManager -p wa -k network-config
+-a always,exit -F arch=b64 -S execve -C uid!=euid -F euid=0 -F auid>=1000 -F auid!=-1 -k elevated-privs
+-a always,exit -F arch=b64 -S init_module,finit_module,delete_module -k modules
+-a always,exit -F arch=b64 -F dir=/etc -S chmod,fchmod,fchmodat,fchmodat2 -F auid>=1000 -F auid!=-1 -k perm-mod
+-a always,exit -F arch=b32 -F dir=/etc -S chmod,fchmod,fchmodat,fchmodat2 -F auid>=1000 -F auid!=-1 -k perm-mod
+-a always,exit -F arch=b64 -F dir=/etc -S chown,fchown,fchownat,lchown -F auid>=1000 -F auid!=-1 -k perm-mod
+-a always,exit -F arch=b32 -F dir=/etc -S chown,fchown,fchownat,lchown -F auid>=1000 -F auid!=-1 -k perm-mod
+-a always,exit -F arch=b64 -F dir=/etc -S setxattr,lsetxattr,fsetxattr,removexattr,lremovexattr,fremovexattr -F auid>=1000 -F auid!=-1 -k perm-mod
+-a always,exit -F arch=b64 -F dir=/etc -S unlink,unlinkat,rename,renameat,renameat2 -F auid>=1000 -F auid!=-1 -k delete
+-a always,exit -F arch=b32 -F dir=/etc -S unlink,unlinkat,rename,renameat,renameat2 -F auid>=1000 -F auid!=-1 -k delete
+-a always,exit -F dir=/run/wrappers -F perm=x -F auid>=1000 -F auid!=-1 -k privileged
+-w /etc/apparmor -p wa -k MAC-policy

@@ -1,0 +1,158 @@
+* {
+  border: none;
+  border-radius: 0;
+  font-family: "Inter", "FiraCode Nerd Font", "Font Awesome 7 Free", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 0;
+}
+
+window#waybar {
+  background: rgba(0, 0, 0, 0.42);
+  color: #ffffff;
+}
+
+tooltip {
+  background: rgba(40, 40, 40, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 8px 12px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.modules-left {
+  padding: 0 6px 0 12px;
+}
+
+.modules-right {
+  padding: 0 8px 0 6px;
+}
+
+#window {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0 10px 0 0;
+}
+
+#workspaces {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 7px;
+  padding: 0;
+  margin: 4px 6px;
+}
+
+#workspaces button {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+  padding: 0 10px;
+  margin: 0;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+#workspaces button:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+#workspaces button.active {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+#workspaces button.urgent {
+  background: rgba(255, 69, 58, 0.35);
+  color: #ff453a;
+}
+
+#custom-minimized,
+#temperature,
+#custom-vpn-status,
+#backlight,
+#bluetooth,
+#network,
+#pulseaudio,
+#battery {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 0 8px;
+  margin: 3px 1px;
+  border-radius: 5px;
+  transition: background 120ms ease;
+}
+
+#clock {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 0 10px;
+  margin: 3px 1px;
+  border-radius: 5px;
+  transition: background 120ms ease;
+}
+
+#custom-minimized:hover,
+#temperature:hover,
+#custom-vpn-status:hover,
+#backlight:hover,
+#bluetooth:hover,
+#network:hover,
+#pulseaudio:hover,
+#battery:hover,
+#clock:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+#temperature.critical {
+  color: #ff453a;
+}
+
+#custom-vpn-status.vpn-active {
+  color: #32d74b;
+}
+
+#custom-vpn-status.wifi-active {
+  color: #ff453a;
+}
+
+#custom-vpn-status.offline {
+  color: #ff9f0a;
+}
+
+#network.disconnected {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+#bluetooth.off {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+#bluetooth.connected {
+  color: #0a84ff;
+}
+
+#battery.charging {
+  color: #32d74b;
+}
+
+#battery.warning:not(.charging) {
+  color: #ff9f0a;
+}
+
+#battery.critical:not(.charging) {
+  color: #ff453a;
+}
+
+#pulseaudio.muted {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+#custom-minimized {
+  color: rgba(255, 255, 255, 0.75);
+}

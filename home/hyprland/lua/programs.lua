@@ -1,0 +1,5 @@
+local terminal = "ghostty"
+local fileManager = "dolphin"
+local menu = "rofi -show drun"
+local BROWSER = "zen-beta"
+local EDITOR = "ghostty -e nvim"

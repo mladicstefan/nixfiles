@@ -1,0 +1,16 @@
+{
+  home = {
+    sessionPath = [
+      "$HOME/.cargo/bin"
+      "$HOME/bin"
+      "$HOME/.local/bin"
+      "$HOME/go/bin"
+    ];
+    sessionVariables = {
+      EDITOR = "nvim";
+      VISUAL = "nvim";
+      GOPATH = "$HOME/go";
+      HOOKED_MODEL = "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3-0.6B/snapshots/c1899de289a04d12100db370d81485cdf75e47ca";
+    };
+  };
+}

@@ -1,0 +1,9 @@
+{
+  networking = {
+    nftables.enable = true;
+    firewall = {
+      enable = true;
+      filterForward = true;
+    };
+  };
+}

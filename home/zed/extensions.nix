@@ -1,0 +1,19 @@
+{
+  programs.zed-editor.extensions = [
+    "catppuccin-blur"
+    "docker-compose"
+    "dockerfile"
+    "git-firefly"
+    "gruvbox-material"
+    "html"
+    "latex"
+    "macos-classic"
+    "nginx"
+    "nvim-nightfox"
+    "svelte"
+    "tombi"
+    "toml"
+    "vscode-dark-modern"
+    "zig"
+  ];
+}

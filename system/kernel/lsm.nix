@@ -1,0 +1,6 @@
+{
+  security.lsm = [
+    "lockdown"
+    "integrity"
+  ];
+}
