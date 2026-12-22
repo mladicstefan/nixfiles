@@ -1,0 +1,31 @@
+# Roadmap
+
+- Backup job
+- Claude Desktop
+- Chromium
+- Firefox
+- IntelliJ IDEA
+- Burp Suite
+- AnyDesk
+- Ollama
+- Stremio
+- containerlab
+- rustfilt
+- mdbook-linkcheck
+- SF Pro font
+- Tokens for command-line tools from the keyring
+- Sandbox for AI agents
+- Password quality policy
+- Kernel hardening parameters
+- Kernel sysctl hardening
+- DNS over TLS
+- Automatic updates
+- Mullvad kill switch for virtual machines
+- More AppArmor profiles
+- Audit of deletes in `/home`
+- Build of the `laptop` host
+- Session lock test
+- USBGuard test with real devices
+- thinkfan test
+- libvirt guest test
+- Snapshot rollback test
