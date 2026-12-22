@@ -3,7 +3,6 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
-    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -14,6 +13,10 @@
     };
     lanzaboote = {
       url = "github:nix-community/lanzaboote/v1.2.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    microvm = {
+      url = "github:microvm-nix/microvm.nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     zen-browser = {
@@ -28,10 +31,10 @@
   outputs =
     {
       nixpkgs,
-      nixpkgs-unstable,
       home-manager,
       disko,
       lanzaboote,
+      microvm,
       zen-browser,
       ...
     }:
@@ -44,15 +47,16 @@
         lib.nixosSystem {
           specialArgs = {
             inherit modulesIn;
-            unstable = import nixpkgs-unstable { inherit system; };
             zen = zen-browser.packages.${system}.beta;
           };
           modules = [
             disko.nixosModules.disko
             lanzaboote.nixosModules.lanzaboote
             home-manager.nixosModules.home-manager
+            microvm.nixosModules.host
           ]
           ++ modulesIn ./system
+          ++ modulesIn ./qubes
           ++ modulesIn ./hosts/${name};
         };
     in
