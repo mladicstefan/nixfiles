@@ -1,7 +1,7 @@
 {
   services.journald.settings.Journal = {
     Storage = "persistent";
-    MaxRetentionSec = "90day";
+    MaxRetentionSec = "4month";
     SystemMaxUse = "2G";
   };
 }

@@ -4,7 +4,6 @@
 - Claude Desktop
 - Chromium
 - Firefox
-- IntelliJ IDEA
 - Burp Suite
 - AnyDesk
 - Ollama
@@ -13,18 +12,30 @@
 - rustfilt
 - mdbook-linkcheck
 - SF Pro font
-- Tokens for command-line tools from the keyring
+- Token wrappers for command-line tools
+- Commit signing with an SSH key
+- FIDO2 key for SSH
 - Sandbox for AI agents
-- Password quality policy
+- Small virtual machines, one per identity
+- Identity forwarding from the main system to those virtual machines
 - Kernel hardening parameters
 - Kernel sysctl hardening
 - DNS over TLS
 - Automatic updates
+- Minimum password length
+- Antivirus
+- Hardware key for sudo
+- Separate administrator account
+- Log of refused connections
+- LLMNR and mDNS off
+- Zen extension allowlist
+- Vulnerability scan timer
+- Weekly log summary
+- Restore test
 - Mullvad kill switch for virtual machines
 - More AppArmor profiles
 - Audit of deletes in `/home`
 - Build of the `laptop` host
-- Session lock test
 - USBGuard test with real devices
 - thinkfan test
 - libvirt guest test
